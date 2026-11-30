@@ -17,6 +17,8 @@ class MatchListItem extends StatelessWidget {
         children: [
           Text("KDA: ${record.kda}"),
           Text("CS: ${record.cs}"),
+          // show it on the match card, round it to two decimals
+          Text("CS/Min: ${record.csPerMin.toStringAsFixed(2)}"),
           Text("Game Length: ${record.gameLength} minutes"),
           Text("Date: ${record.date}"),
           Text("Result: ${record.won ? "Win" : "Loss"}"),
