@@ -1,5 +1,7 @@
 // Data class to keep track of a single logged match.
 
+// import 'dart:nativewrappers/_internal/vm/lib/ffi_native_type_patch.dart';
+
 enum Role { top, jungle, mid, adc, support }
 
 class MatchRecord {
@@ -27,6 +29,5 @@ class MatchRecord {
 
   String get kda => "$kills/$deaths/$assists";
 
-
-
+  double get csPerMin => (gameLength == 0) ? 0: cs/gameLength;
 }
